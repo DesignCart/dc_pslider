@@ -1,0 +1,16 @@
+.dc-pslider-wrapper {
+  width: 100%;
+}
+
+.dc-pslider-wrapper .dc-pslider-item img {
+  width: 100%;
+  display: block;
+}
+
+.dc-pslider-wrapper .owl-nav button.owl-prev,
+.dc-pslider-wrapper .owl-nav button.owl-next {
+  border: none;
+  padding: 8px 12px;
+  font-size: 16px;
+}
+

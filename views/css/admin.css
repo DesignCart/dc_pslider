@@ -1,0 +1,13 @@
+.dc-pslider-slides .panel.dc-pslider-slide-row {
+  cursor: move;
+}
+
+.dc-pslider-slide-row .dc-pslider-handle {
+  cursor: move;
+  margin-right: 8px;
+}
+
+.dc-pslider-slide-row .dc-pslider-title {
+  font-weight: 600;
+}
+
